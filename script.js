@@ -32,6 +32,7 @@ function formatCartCount() {
 }
 
 function renderCart() {
+  clearOrderDraft();
   if (!cartItemsElement || !cartCountElement) {
     return;
   }
@@ -83,6 +84,7 @@ function renderCart() {
 
       if (!Number.isNaN(value) && value >= 0.5) {
         cart[index].weight = value;
+        clearOrderDraft();
       }
     });
   });
@@ -132,9 +134,35 @@ if (addQuickItemButton && quickCut && quickWeight) {
   });
 }
 
-if (orderForm) {
+const orderMethod = document.querySelector("#order-method");
+const orderAddress = document.querySelector("#customer-address");
+const addressFields = document.querySelector("#address-fields");
+const orderDraft = document.querySelector("#order-draft");
+const orderDraftText = document.querySelector("#order-draft-text");
+const orderSend = document.querySelector("#order-send");
+
+function clearOrderDraft() {
+  if (orderDraft) orderDraft.hidden = true;
+  if (orderSend) orderSend.removeAttribute("href");
+}
+
+function syncAddress() {
+  const delivery = orderMethod.value === "entrega";
+  addressFields.hidden = !delivery;
+  addressFields.style.display = delivery ? "" : "none";
+  orderAddress.disabled = !delivery;
+  orderAddress.required = delivery;
+  if (!delivery) orderAddress.value = "";
+}
+
+if (orderForm && orderMethod && orderAddress && addressFields && orderDraft && orderDraftText && orderSend) {
+  syncAddress();
+  orderMethod.addEventListener("change", syncAddress);
+  orderForm.addEventListener("input", clearOrderDraft);
+  orderForm.addEventListener("change", clearOrderDraft);
   orderForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    clearOrderDraft();
 
     if (cart.length === 0) {
       cartItemsElement.innerHTML = '<p class="cart-empty">Adicione pelo menos um corte antes de solicitar o orcamento.</p>';
@@ -142,27 +170,44 @@ if (orderForm) {
     }
 
     const name = document.querySelector("#customer-name")?.value.trim();
-    const address = document.querySelector("#customer-address")?.value.trim();
-    const storePhone = document.querySelector("#order-store")?.value;
-    const storeName = document.querySelector("#order-store")?.selectedOptions[0]?.textContent.trim();
+    const delivery = orderMethod.value === "entrega";
+    const address = delivery ? orderAddress.value.trim() : "";
+    if (!name) {
+      document.querySelector("#customer-name").focus();
+      return;
+    }
+    if (delivery && !address) {
+      orderAddress.focus();
+      return;
+    }
+    const store = document.querySelector("#order-store");
+    const storeName = store?.selectedOptions[0]?.textContent.trim();
+    const storePhone = store?.value;
+    if (!["5591981636475", "5591988648944"].includes(storePhone)) return;
     const notes = document.querySelector("#order-notes")?.value.trim();
 
     const items = cart.map((item) => `- ${item.cut}: ${item.weight} kg`).join("\n");
 
     const message = [
-      "Ola! Quero solicitar um orcamento no Frigorifico Carne Boa.",
+      "Olá! Quero solicitar um orçamento no Frigorífico Carne Boa.",
       `Loja escolhida: ${storeName}`,
       `Nome: ${name}`,
-      `Endereco: ${address}`,
+      `Modalidade: ${delivery ? "Entrega" : "Retirada na loja"}`,
+      delivery ? `Endereço: ${address}` : null,
       "Itens do carrinho:",
       items,
       notes ? `Observacoes: ${notes}` : null,
-      "Favor informar os valores pelo WhatsApp desta loja.",
+      delivery
+        ? "Por favor, confirmem disponibilidade, valores e taxa de entrega."
+        : "Por favor, confirmem disponibilidade, valores e horário de retirada.",
     ]
       .filter(Boolean)
       .join("\n");
 
-    window.open(`https://wa.me/${storePhone}?text=${encodeURIComponent(message)}`, "_blank");
+    orderDraftText.textContent = message;
+    orderSend.href = `https://wa.me/${storePhone}?text=${encodeURIComponent(message)}`;
+    orderDraft.hidden = false;
+    document.querySelector("#order-draft-title").focus();
   });
 }
 

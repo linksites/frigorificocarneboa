@@ -167,8 +167,12 @@
 
             <div class="field-grid">
               <div class="field-group">
-                <label for="customer-address">Endereco</label>
-                <input id="customer-address" name="customer-address" type="text" placeholder="Rua, numero, bairro" required />
+                <label for="order-method">Como você quer receber?</label>
+                <select id="order-method" name="order-method" required>
+                  <option value="">Escolha uma opção</option>
+                  <option value="retirada">Retirar na loja</option>
+                  <option value="entrega">Pedir entrega</option>
+                </select>
               </div>
 
               <div class="field-group">
@@ -180,6 +184,12 @@
               </div>
             </div>
 
+            <div class="field-group" id="address-fields" hidden style="display:none">
+              <label for="customer-address">Endereço de entrega</label>
+              <input id="customer-address" name="customer-address" type="text"
+                placeholder="Rua, número e bairro" autocomplete="street-address" maxlength="200" disabled />
+              <small>A loja confirma a disponibilidade da entrega e o valor pelo WhatsApp.</small>
+            </div>
             <div class="field-grid">
               <div class="field-group">
                 <label for="quick-cut">Adicionar corte rapido</label>
@@ -247,7 +257,13 @@
               <textarea id="order-notes" name="order-notes" rows="4" placeholder="Ex: cortar em bifes, separar gordura, entregar hoje..."></textarea>
             </div>
 
-            <button class="btn btn-primary form-submit" type="submit">Solicitar orcamento no WhatsApp</button>
+            <button class="btn btn-primary form-submit" type="submit">Conferir pedido</button>
+            <section id="order-draft" hidden aria-labelledby="order-draft-title">
+              <h3 id="order-draft-title" tabindex="-1">Confira a mensagem</h3>
+              <p id="order-draft-text" style="white-space:pre-wrap;overflow-wrap:anywhere"></p>
+              <a class="btn btn-primary" id="order-send" target="_blank" rel="noopener noreferrer">Abrir WhatsApp da loja</a>
+              <p>O pedido só será enviado quando você tocar em Enviar no WhatsApp.</p>
+            </section>
           </form>
         </div>
       </section>
@@ -305,6 +321,6 @@
 
     <a class="floating-whatsapp" href="#carrinho" aria-label="Ir para o carrinho">+</a>
 
-    <script src="./script.js?v=20260314-1"></script>
+    <script src="./script.js?v=retirada-entrega-1"></script>
   </body>
 </html>

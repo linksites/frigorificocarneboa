@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Frigorifico Carne Boa | Cortes e pedidos no WhatsApp</title>
+    <title>Frigorífico Carne Boa | Pedidos no WhatsApp</title>
     <meta
       name="description"
-      content="Frigorifico Carne Boa em Belem do Para. Escolha seus cortes, informe o peso em quilos e envie o pedido para a Loja 01 ou Loja 02 pelo WhatsApp."
+      content="Frigorífico Carne Boa em Belém do Pará. Peça pelo WhatsApp da Loja 01 ou Loja 02 e combine retirada ou entrega com a atendente."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -47,6 +47,14 @@
 @media(max-width:620px){.cb-shop-grid,.cb-place{grid-template-columns:1fr}.cb-place-photo{height:155px;min-height:0}.cb-route{width:100%}}
 .cb-chat:hover{background:#d9efdf;color:#155d44}
 .cb-chat:focus-visible{outline:3px solid #9c6d00;outline-offset:4px}
+.cb-contact{position:relative;scroll-margin-top:6rem}
+.cb-order-anchor{position:absolute;top:0;left:0;scroll-margin-top:6rem}
+.cb-shop[id]{scroll-margin-top:6rem}
+.cb-order-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cb-order-actions .cb-action{min-height:48px;line-height:1.25}
+.cb-pickup{background:#eef4fb;color:#174d78;border:1px solid #c9dced}
+.cb-pickup:hover{background:#dceafa;color:#113c5e}
+.cb-order-actions a:focus-visible{outline:3px solid #174d78;outline-offset:3px}
 </style>
 </head>
   <body>
@@ -65,12 +73,12 @@
         <nav class="main-nav" id="main-nav" aria-label="Menu principal">
           <a href="#inicio">Inicio</a>
           <a href="#localizacao">Localizacao</a>
-          <a href="#carrinho">Carrinho</a>
+          <a href="#pedidos">Pedidos</a>
           <a href="#lojas">Lojas</a>
           <a href="#contato">Contato</a>
         </nav>
 
-        <a class="header-cta" href="#carrinho">Montar pedido</a>
+        <a class="header-cta" href="#pedidos">Fazer pedido</a>
       </div>
     </header>
 
@@ -78,20 +86,20 @@
       <section class="hero" id="inicio">
         <div class="container hero-layout">
           <div class="hero-copy">
-            <h1>Escolha o corte, informe os quilos e envie seu pedido para a loja certa.</h1>
+            <h1>Faça seu pedido pelo WhatsApp</h1>
           <p>
-            Uma experiencia pensada para celular, com navegacao simples, carrinho por quilo e valores informados somente pelos canais oficiais no WhatsApp.
+            Escolha a loja e diga se prefere retirar ou receber em casa. A atendente confirma seu pedido, os preços e a disponibilidade pelo WhatsApp.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#carrinho">Fazer pedido</a>
+            <a class="btn btn-primary" href="#pedidos">Pedir pelo WhatsApp</a>
             <a class="btn btn-secondary" href="#localizacao">Ver localizacao</a>
           </div>
 
           <div class="hero-points">
-            <span>Pedido por quilo</span>
+            <span>Retirada ou entrega</span>
             <span>Loja 01 e Loja 02</span>
-            <span>Valores so no WhatsApp</span>
+            <span>Atendimento pelo WhatsApp</span>
             </div>
           </div>
 
@@ -106,22 +114,24 @@
 
             <div class="hero-floating hero-floating-note">
               <strong>Pedido simples</strong>
-              <span>Escolha o corte, informe o peso e adicione ao carrinho. Envie para o WhatsApp.</span>
+              <span>Retire na loja ou consulte a entrega para o seu bairro.</span>
             </div>
           </div>
         </div>
       </section>
 
-<section id="contato" class="cb-section cb-contact">
+<section id="pedidos" class="cb-section cb-contact" aria-labelledby="pedidos-titulo">
+ <span id="contato" class="cb-order-anchor" aria-hidden="true"></span>
+ <span id="carrinho" class="cb-order-anchor" aria-hidden="true"></span>
  <div class="container">
   <p class="cb-kicker">Atendimento Carne Boa</p>
-  <h2>Fale com a loja</h2>
-  <p class="cb-intro">Escolha uma unidade para consultar cortes, valores ou combinar a retirada.</p>
-  <div class="cb-shop-grid"><article class="cb-shop"><div class="cb-shop-head"><span class="cb-icon cb-wa"><svg viewBox="0 0 24 24" role="img" focusable="false">
+  <h2 id="pedidos-titulo">Retirada ou entrega?</h2>
+  <p class="cb-intro">Na loja de sua preferência, toque em retirar ou pedir entrega. Você combina os itens, valores e demais detalhes com a atendente, direto no WhatsApp.</p>
+  <div class="cb-shop-grid"><article class="cb-shop" id="pedido-loja-01"><div class="cb-shop-head"><span class="cb-icon cb-wa"><svg viewBox="0 0 24 24" role="img" focusable="false">
                     <path d="M19.05 4.94A9.94 9.94 0 0 0 12.02 2C6.5 2 2 6.49 2 12.02c0 1.77.46 3.49 1.33 5.01L2 22l5.11-1.3a10 10 0 0 0 4.9 1.25h.01c5.52 0 10.01-4.49 10.01-10.02a9.95 9.95 0 0 0-2.98-6.99ZM12.02 20.26h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.04.77.81-2.96-.2-.31a8.31 8.31 0 1 1 6.97 3.84Zm4.56-6.22c-.25-.13-1.47-.72-1.7-.8-.23-.08-.39-.13-.56.12-.17.25-.65.8-.79.97-.15.17-.29.19-.54.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.36-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.38-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.09s.91 2.43 1.03 2.59c.13.17 1.78 2.72 4.31 3.81.6.26 1.08.42 1.45.54.61.19 1.16.16 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"></path>
-                  </svg></span><div><h3>Loja 01</h3><p>(91) 98163-6475</p></div></div><a class="cb-action cb-chat" href="https://wa.me/5591981636475" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp com a Loja 01">Conversar no WhatsApp <span aria-hidden="true">↗</span></a></article><article class="cb-shop"><div class="cb-shop-head"><span class="cb-icon cb-wa"><svg viewBox="0 0 24 24" role="img" focusable="false">
+                  </svg></span><div><h3>Loja 01</h3><p>(91) 98163-6475</p></div></div><div class="cb-order-actions"><a class="cb-action cb-pickup" data-pedido="retirada" href="https://wa.me/5591981636475?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20para%20retirar%20na%20loja." target="_blank" rel="noopener noreferrer" aria-label="Retirar na loja pelo WhatsApp da Loja 01">Retirar na loja</a><a class="cb-action cb-chat" data-pedido="entrega" href="https://wa.me/5591981636475?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20para%20entrega.%20Podem%20confirmar%20se%20atendem%20meu%20bairro%3F" target="_blank" rel="noopener noreferrer" aria-label="Pedir entrega pelo WhatsApp da Loja 01">Pedir entrega</a></div></article><article class="cb-shop" id="pedido-loja-02"><div class="cb-shop-head"><span class="cb-icon cb-wa"><svg viewBox="0 0 24 24" role="img" focusable="false">
                     <path d="M19.05 4.94A9.94 9.94 0 0 0 12.02 2C6.5 2 2 6.49 2 12.02c0 1.77.46 3.49 1.33 5.01L2 22l5.11-1.3a10 10 0 0 0 4.9 1.25h.01c5.52 0 10.01-4.49 10.01-10.02a9.95 9.95 0 0 0-2.98-6.99ZM12.02 20.26h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.04.77.81-2.96-.2-.31a8.31 8.31 0 1 1 6.97 3.84Zm4.56-6.22c-.25-.13-1.47-.72-1.7-.8-.23-.08-.39-.13-.56.12-.17.25-.65.8-.79.97-.15.17-.29.19-.54.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.36-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.38-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.09s.91 2.43 1.03 2.59c.13.17 1.78 2.72 4.31 3.81.6.26 1.08.42 1.45.54.61.19 1.16.16 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"></path>
-                  </svg></span><div><h3>Loja 02</h3><p>(91) 98864-8944</p></div></div><a class="cb-action cb-chat" href="https://wa.me/5591988648944" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp com a Loja 02">Conversar no WhatsApp <span aria-hidden="true">↗</span></a></article></div>
+                  </svg></span><div><h3>Loja 02</h3><p>(91) 98864-8944</p></div></div><div class="cb-order-actions"><a class="cb-action cb-pickup" data-pedido="retirada" href="https://wa.me/5591988648944?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20para%20retirar%20na%20loja." target="_blank" rel="noopener noreferrer" aria-label="Retirar na loja pelo WhatsApp da Loja 02">Retirar na loja</a><a class="cb-action cb-chat" data-pedido="entrega" href="https://wa.me/5591988648944?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20para%20entrega.%20Podem%20confirmar%20se%20atendem%20meu%20bairro%3F" target="_blank" rel="noopener noreferrer" aria-label="Pedir entrega pelo WhatsApp da Loja 02">Pedir entrega</a></div></article></div>
   <a class="cb-social" href="https://www.instagram.com/frigorificocarneboa_/" target="_blank" rel="noopener noreferrer">
    <span class="cb-icon cb-ig"><svg viewBox="0 0 24 24" role="img" focusable="false">
                     <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.88 1.12a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26ZM12 6.5A5.5 5.5 0 1 1 6.5 12 5.5 5.5 0 0 1 12 6.5Zm0 1.5A4 4 0 1 0 16 12a4 4 0 0 0-4-4Z"></path>
@@ -145,144 +155,21 @@
  </div>
 </section>
 
-      <section class="section section-order" id="carrinho">
-        <div class="container order-layout">
-          <div class="order-copy">
-            <p class="section-kicker">Carrinho e orcamento</p>
-            <h2>Monte o carrinho e solicite o orcamento da loja</h2>
-            <p>
-              Nenhum valor aparece no site. Os itens do carrinho sao enviados para a unidade escolhida, que responde com o orcamento diretamente pelo WhatsApp.
-            </p>
-            <div class="cart-rule">
-              <strong>Regra do site</strong>
-              <span>Qualquer referencia a valores deve ser tratada somente pelos canais de WhatsApp.</span>
-            </div>
-          </div>
-
-          <form class="order-form" id="order-form">
-            <div class="field-group">
-              <label for="customer-name">Seu nome</label>
-              <input id="customer-name" name="customer-name" type="text" placeholder="Digite seu nome" required />
-            </div>
-
-            <div class="field-grid">
-              <div class="field-group">
-                <label for="order-method">Como você quer receber?</label>
-                <select id="order-method" name="order-method" required>
-                  <option value="">Escolha uma opção</option>
-                  <option value="retirada">Retirar na loja</option>
-                  <option value="entrega">Pedir entrega</option>
-                </select>
-              </div>
-
-              <div class="field-group">
-                <label for="order-store">Loja</label>
-                <select id="order-store" name="order-store" required>
-                  <option value="5591981636475">Loja 01</option>
-                  <option value="5591988648944">Loja 02</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field-group" id="address-fields" hidden style="display:none">
-              <label for="customer-address">Endereço de entrega</label>
-              <input id="customer-address" name="customer-address" type="text"
-                placeholder="Rua, número e bairro" autocomplete="street-address" maxlength="200" disabled />
-              <small>A loja confirma a disponibilidade da entrega e o valor pelo WhatsApp.</small>
-            </div>
-            <div class="field-grid">
-              <div class="field-group">
-                <label for="quick-cut">Adicionar corte rapido</label>
-                <select id="quick-cut" name="quick-cut">
-                  <option value="">Selecione um corte</option>
-                  <option>Agulha</option>
-                  <option>Alcatra</option>
-                  <option>Acem</option>
-                  <option>Bananinha</option>
-                  <option>Carne moida</option>
-                  <option>Chuleta</option>
-                  <option>Contra file</option>
-                  <option>Costela</option>
-                  <option>Costela minga</option>
-                  <option>Coxao mole</option>
-                  <option>Coxao duro</option>
-                  <option>Cupim</option>
-                  <option>Figado bovino</option>
-                  <option>File mignon</option>
-                  <option>Fraldinha</option>
-                  <option>Lagarto</option>
-                  <option>Maminha</option>
-                  <option>Musculo</option>
-                  <option>Paleta</option>
-                  <option>Patinho</option>
-                  <option>Pernil bovino</option>
-                  <option>Picanha</option>
-                  <option>Peito</option>
-                  <option>Rabada</option>
-                  <option>T-bone</option>
-                  <option>Toscana</option>
-                  <option>Linguica mista</option>
-                  <option>Linguica de frango</option>
-                  <option>Frango inteiro</option>
-                  <option>Coxa e sobrecoxa</option>
-                  <option>Asa de frango</option>
-                  <option>Drumette</option>
-                  <option>File de peito</option>
-                  <option>Peito com osso</option>
-                  <option>Sobrecoxa desossada</option>
-                </select>
-              </div>
-
-              <div class="field-group">
-                <label for="quick-weight">Peso inicial em kg</label>
-                <div class="inline-field">
-                  <input id="quick-weight" name="quick-weight" type="number" min="0.5" step="0.5" placeholder="Ex: 2.5" />
-                  <button class="btn btn-neutral" id="add-quick-item" type="button">Adicionar</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="cart-panel">
-              <div class="cart-header">
-                <h3>Itens do carrinho</h3>
-                <span id="cart-count">0 itens</span>
-              </div>
-              <div class="cart-items" id="cart-items">
-                <p class="cart-empty">Seu carrinho esta vazio. Adicione cortes pela tabela ou pelo seletor acima.</p>
-              </div>
-            </div>
-
-            <div class="field-group">
-              <label for="order-notes">Observacoes</label>
-              <textarea id="order-notes" name="order-notes" rows="4" placeholder="Ex: cortar em bifes, separar gordura, entregar hoje..."></textarea>
-            </div>
-
-            <button class="btn btn-primary form-submit" type="submit">Conferir pedido</button>
-            <section id="order-draft" hidden aria-labelledby="order-draft-title">
-              <h3 id="order-draft-title" tabindex="-1">Confira a mensagem</h3>
-              <p id="order-draft-text" style="white-space:pre-wrap;overflow-wrap:anywhere"></p>
-              <a class="btn btn-primary" id="order-send" target="_blank" rel="noopener noreferrer">Abrir WhatsApp da loja</a>
-              <p>O pedido só será enviado quando você tocar em Enviar no WhatsApp.</p>
-            </section>
-          </form>
-        </div>
-      </section>
-
       <section class="section section-stores" id="lojas">
         <div class="container stores-layout">
           <div class="stores-copy">
             <p class="section-kicker">Nossas unidades</p>
             <h2>Duas lojas prontas para atender</h2>
             <p>
-              A marca agora tem uma estrutura visual mais clara para navegacao em telas pequenas, mantendo o acesso rapido as duas unidades.
+              Escolha a unidade mais conveniente e combine seu pedido com a equipe pelo WhatsApp.
             </p>
 
             <div class="store-list">
-              <a class="store-item" href="https://wa.me/5591981636475" target="_blank" rel="noopener noreferrer">
+              <a class="store-item" href="#pedido-loja-01">
                 <strong>Loja 01</strong>
                 <span>WhatsApp: (91) 98163-6475</span>
               </a>
-              <a class="store-item" href="https://wa.me/5591988648944" target="_blank" rel="noopener noreferrer">
+              <a class="store-item" href="#pedido-loja-02">
                 <strong>Loja 02</strong>
                 <span>WhatsApp: (91) 98864-8944</span>
               </a>
@@ -312,15 +199,15 @@
         <nav class="footer-nav" aria-label="Menu do rodape">
           <a href="#inicio">Inicio</a>
           <a href="#localizacao">Localizacao</a>
-          <a href="#carrinho">Carrinho</a>
+          <a href="#pedidos">Pedidos</a>
           <a href="#lojas">Lojas</a>
           <a href="#contato">Contato</a>
         </nav>
       </div>
     </footer>
 
-    <a class="floating-whatsapp" href="#carrinho" aria-label="Ir para o carrinho">+</a>
+    <a class="floating-whatsapp" href="#pedidos" aria-label="Pedir pelo WhatsApp">+</a>
 
-    <script src="./script.js?v=retirada-entrega-1"></script>
+    <script src="./script.js?v=pedido-whatsapp-1"></script>
   </body>
 </html>
